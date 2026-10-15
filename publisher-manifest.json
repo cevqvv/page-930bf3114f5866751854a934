@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "656acbf251d313a06326eaca",
+  "owner": "cevqvv",
+  "repo": "page-930bf3114f5866751854a934",
+  "title": "小火箭分享",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "930bf3114f5866751854a934",
+      "a": "小火箭分享",
+      "b": "",
+      "entity": "小火箭分享",
+      "brand": "小火箭分享",
+      "separator": "",
+      "path": "index.html",
+      "hash": "cc9fd33b6729245413f37ebd6d56f146e5b9e1cbf969641f5340208df6e22899",
+      "content": {
+        "keyword1": "小火箭分享",
+        "keyword2": "",
+        "primary_entity": "小火箭分享",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "小火箭分享提供专业的VPN梯子网络加速服务和机场订阅，支持客户端下载。享受每月100GB-1000GB高速流量，流媒体解锁和游戏加速优化，稳定可靠的网络体验。",
+          "AI_DESCRIPTION": "小火箭分享提供专业的VPN梯子网络加速服务和机场订阅，支持客户端下载。享受每月100GB-1000GB高速流量，流媒体解锁和游戏加速优化，稳定可靠的网络体验。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --deep-blue: #0A2540;\n            --cyan: #00BFA5;\n            --light-gray: #f8f9fa;\n        }\n        * { box-sizing: border-box; margin:0; padding:0; }\n        body {\n            font-family: system-ui, -apple-system, sans-serif;\n            background: var(--deep-blue);\n            color: #fff;\n            line-height: 1.7;\n            padding: 20px 0;\n        }\n        main {\n            max-width: 1100px;\n            margin: 0 auto;\n            padding: 0 20px;\n        }\n        @media (max-width: 768px) {\n            main { padding: 0 15px; }\n        }\n        h1 {\n            font-size: 2.8em;\n            color: var(--cyan);\n            text-align: center;\n            margin-bottom: 20px;\n            text-shadow: 0 2px 10px rgba(0,191,165,0.3);\n        }\n        .hero {\n            background: linear-gradient(135deg, #0A2540, #1a3a5f);\n            padding: 60px 20px;\n            border-radius: 16px;\n            margin-bottom: 40px;\n            text-align: center;\n            box-shadow: 0 10px 30px rgba(0,0,0,0.3);\n        }\n        h2 {\n            font-size: 2.1em;\n            color: var(--cyan);\n            margin: 50px 0 20px;\n            padding-bottom: 10px;\n            border-bottom: 3px solid var(--cyan);\n        }\n        .intro {\n            font-size: 1.15em;\n            max-width: 800px;\n            margin: 0 auto 40px;\n            text-align: center;\n            color: #ddd;\n        }\n        .scenarios {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));\n            gap: 20px;\n            margin-bottom: 50px;\n        }\n        .scenario-card {\n            background: rgba(255,255,255,0.08);\n            padding: 30px 25px;\n            border-radius: 12px;\n            border: 1px solid rgba(0,191,165,0.2);\n        }\n        .scenario-card h3 {\n            color: var(--cyan);\n            margin-bottom: 15px;\n        }\n        .scenarios ul {\n            padding-left: 25px;\n        }\n        .plans {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));\n            gap: 30px;\n            margin: 60px 0;\n        }\n        .plan {\n            background: rgba(255,255,255,0.06);\n            border-radius: 16px;\n            padding: 35px 25px;\n            border: 2px solid #00BFA5;\n            transition: transform 0.3s;\n        }\n        .plan.featured {\n            transform: scale(1.04);\n            box-shadow: 0 15px 35px rgba(0,191,165,0.25);\n            border-color: #00BFA5;\n        }\n        .plan h3 {\n            font-size: 1.6em;\n            margin-bottom: 15px;\n            color: var(--cyan);\n        }\n        .price {\n            font-size: 2.2em;\n            font-weight: bold;\n            color: #fff;\n            margin: 15px 0;\n        }\n        .annual {\n            color: #aaa;\n            font-size: 1em;\n        }\n        .features {\n            list-style: none;\n            padding: 0;\n        }\n        .features li {\n            padding: 8px 0 8px 30px;\n            position: relative;\n        }\n        .features li:before {\n            content: \"✓\";\n            position: absolute;\n            left: 0;\n            color: var(--cyan);\n        }\n        table {\n            width: 100%;\n            border-collapse: collapse;\n            margin: 40px 0;\n            background: rgba(255,255,255,0.05);\n        }\n        th, td {\n            padding: 18px 12px;\n            text-align: left;\n            border-bottom: 1px solid rgba(255,255,255,0.1);\n        }\n        th {\n            background: rgba(0,191,165,0.1);\n            color: var(--cyan);\n            font-weight: 600;\n        }\n        .faq-grid {\n            display: grid;\n            grid-template-columns: 1fr;\n            gap: 12px;\n        }\n        @media (min-width: 640px) {\n            .faq-grid { grid-template-columns: repeat(2, 1fr); }\n        }\n        details {\n            background: rgba(255,255,255,0.07);\n            margin-bottom: 12px;\n            border-radius: 10px;\n            overflow: hidden;\n        }\n        summary {\n            padding: 18px 22px;\n            font-weight: 600;\n            cursor: pointer;\n            list-style: none;\n            position: relative;\n        }\n        summary::-webkit-details-marker { display: none; }\n        summary:after {\n            content: \"▶\";\n            position: absolute;\n            right: 22px;\n            transition: transform 0.3s;\n        }\n        details[open] summary:after {\n            transform: rotate(90deg);\n        }\n        .answer {\n            padding: 0 22px 22px;\n            color: #ddd;\n        }\n        .cta {\n            text-align: center;\n            margin: 70px 0 40px;\n        }\n        .cta a {\n            display: inline-block;\n            background: var(--cyan);\n            color: var(--deep-blue);\n            padding: 16px 48px;\n            font-size: 1.15em;\n            border-radius: 9999px;\n            text-decoration: none;\n            font-weight: 600;\n            box-shadow: 0 8px 25px rgba(0,191,165,0.3);\n        }\n        footer {\n            text-align: center;\n            padding: 50px 20px 30px;\n            color: #888;\n            font-size: 0.95em;\n        }\n        .anchor {\n            scroll-margin-top: 80px;\n        }\n    </style>\n\n\n    <main>\n        <div class=\"hero\">\n            <h1>小火箭分享</h1>\n            <p>专业VPN梯子 · 机场订阅 · 客户端下载 · 极速网络加速</p>\n        </div>\n\n        <h2 class=\"anchor\">品牌简介</h2>\n        <p class=\"intro\">小火箭分享是专注VPN加速和机场订阅的优质平台。我们提供高速稳定的网络连接，支持流媒体解锁和游戏优化，让你畅享无阻的在线体验。</p>\n\n        <h2 class=\"anchor\">使用场景</h2>\n        <div class=\"scenarios\">\n            <div class=\"scenario-card\">\n                <h3>家庭日常</h3>\n                <ul>\n                    <li>多人在线办公和学习</li>\n                    <li>远程桌面访问</li>\n                    <li>智能家居智能控制</li>\n                </ul>\n            </div>\n            <div class=\"scenario-card\">\n                <h3>游戏加速</h3>\n                <ul>\n                    <li>IPLC专线优化延迟</li>\n                    <li>多人在线竞技游戏</li>\n                    <li>高清画质直播</li>\n                </ul>\n            </div>\n            <div class=\"scenario-card\">\n                <h3>流媒体解锁</h3>\n                <ul>\n                    <li>Netflix、Disney+、YouTube</li>\n                    <li>海外视频平台</li>\n                    <li>国际新闻资讯</li>\n                </ul>\n            </div>\n        </div>\n\n        <h2 class=\"anchor\">操作说明</h2>\n        <ol>\n            <li>访问官网下载客户端或APP</li>\n            <li>注册账号并选择适合的套餐</li>\n            <li>订阅成功后立即获得节点</li>\n            <li>一键连接任意节点即可使用</li>\n            <li>支持3-20台设备同时在线</li>\n        </ol>\n\n        <h2 class=\"anchor\">套餐对比</h2>\n        \n            \n                \n                    项目\n                    基础版\n                    旗舰版\n                    团队版\n                \n            \n            \n                \n                    月付价格\n                    ¥15/月\n                    ¥35/月\n                    ¥85/月\n                \n                \n                    年付价格\n                    ¥150/年\n                    ¥350/年\n                    ¥850/年\n                \n                \n                    流量包\n                    100GB/月\n                    300GB/月\n                    1000GB/月\n                \n                \n                    设备支持\n                    3台\n                    5台\n                    20台\n                \n                \n                    流媒体解锁\n                    基础\n                    全节点原生\n                    VIP专属\n                \n                \n                    游戏加速\n                    普通线路\n                    IPLC专线\n                    VIP高带宽\n                \n                \n                    客服支持\n                    普通工单\n                    7x24优先\n                    专属客户经理\n                \n            \n        \n\n        <div class=\"plans\">\n            <div class=\"plan\">\n                <h3>基础版</h3>\n                <div class=\"price\">¥15<span class=\"annual\">/月</span></div>\n                <div class=\"annual\">年付仅需 ¥150/年</div>\n                <ul class=\"features\">\n                    <li>100GB极速流量</li>\n                    <li>3台设备在线</li>\n                    <li>基础流媒体解锁</li>\n                    <li>普通线路节点</li>\n                </ul>\n            </div>\n            <div class=\"plan featured\">\n                <h3>旗舰版</h3>\n                <div class=\"price\">¥35<span class=\"annual\">/月</span></div>\n                <div class=\"annual\">年付仅需 ¥350/年</div>\n                <ul class=\"features\">\n                    <li>300GB极速流量</li>\n                    <li>5台设备在线</li>\n                    <li>全节点原生流媒体</li>\n                    <li>IPLC游戏加速</li>\n                    <li>7x24优先支持</li>\n                </ul>\n            </div>\n            <div class=\"plan\">\n                <h3>团队版</h3>\n                <div class=\"price\">¥85<span class=\"annual\">/月</span></div>\n                <div class=\"annual\">年付仅需 ¥850/年</div>\n                <ul class=\"features\">\n                    <li>1000GB极速流量</li>\n                    <li>20台设备在线</li>\n                    <li>VIP高带宽节点</li>\n                    <li>企业定制路由</li>\n                    <li>专属客户经理</li>\n                </ul>\n            </div>\n        </div>\n\n        <h2 class=\"anchor\">常见问题</h2>\n        <div class=\"faq-grid\">\n            <details>\n                <summary>小火箭分享是什么？</summary>\n                <div class=\"answer\">小火箭分享是专业的VPN梯子网络加速平台，提供机场订阅和客户端下载服务，帮助用户实现高速稳定、安全的网络访问。</div>\n            </details>\n            <details>\n                <summary>如何订阅和下载客户端？</summary>\n                <div class=\"answer\">在官网下载客户端或APP，注册账号后选择套餐进行支付，订阅成功立即获得节点链接，可一键连接使用。</div>\n            </details>\n            <details>\n                <summary>各套餐支持多少流量和设备？</summary>\n                <div class=\"answer\">基础版100GB/月 3台设备，旗舰版300GB/月 5台设备，团队版1000GB/月 20台设备，可根据需求选择。</div>\n            </details>\n            <details>\n                <summary>支持解锁哪些流媒体平台？</summary>\n                <div class=\"answer\">基础版解锁主流平台，旗舰版和团队版提供全节点原生解锁，支持Netflix、Disney+、YouTube等。</div>\n            </details>\n            <details>\n                <summary>游戏加速效果如何？</summary>\n                <div class=\"answer\">旗舰版和团队版提供IPLC专线和VIP高带宽节点，显著降低游戏延迟，提升玩游戏体验。</div>\n            </details>\n            <details>\n                <summary>客服支持和服务时长？</summary>\n                <div class=\"answer\">旗舰版提供7x24优先工单，团队版拥有专属客户经理，全天候响应，帮助您快速解决问题。</div>\n            </details>\n            <details>\n                <summary>隐私和安全保障？</summary>\n                <div class=\"answer\">采用AES-256加密协议，零日志政策，保护您的上网数据和隐私安全。</div>\n            </details>\n        </div>\n\n        <div class=\"cta\">\n            <a href=\"#plans\">立即查看套餐</a>\n        </div>\n\n        <footer>\n            小火箭分享 · 机场订阅 · 客户端下载 · 官网下载 · VPN加速器<br>\n            版权所有 © 2024 小火箭分享\n        </footer>\n    <section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n\n",
+          "hash": "c2fb8e0f2b2126ff7fa34bb8f252be596745af92cf8ca9ba771423a043cd50d7",
+          "seo": {
+            "title": "小火箭分享 VPN 加速器 | 机场订阅 客户端下载 高速网络",
+            "keywords": "小火箭分享, VPN加速器, 机场订阅, 客户端下载, VPN网络加速, 流媒体解锁, 游戏加速",
+            "description": "小火箭分享提供专业的VPN梯子网络加速服务和机场订阅，支持客户端下载。享受每月100GB-1000GB高速流量，流媒体解锁和游戏加速优化，稳定可靠的网络体验。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "cmzlk.cn",
+    "host": "p-352b0bc77e.cmzlk.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "38e516745989f59835f2ea0f9e446cfb6e5753d8fc074dd035ae11f277ce802b",
+    "sitemap.xml": "106933c6018b256c5a62a58ca440993e2bcb4dffa8a7a770674c64eb56c6d11c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4f0f84d8817459462bd66b4b61edf198cebf6948d9ffa1e1b1c4a6c25a8a1704",
+    "robots.txt": "e826560929fc49b835a73a545a6981bc73fc521cae216144b7a3467ff6dc1ad9",
+    "62f1b571e171e7f618682d9be48e39e7.txt": "70aef527182f123b176512a41ae440a4e4e69dcf521e2834c2b5e6247f819a7b"
+  },
+  "revision": "06a01c856e619175d216b70fbcdeea50945783925d6b7ffb8c4a3cfb6b195416"
+}
